@@ -1,0 +1,8 @@
+﻿title: Braing Friend 說明與政策
+description: Braing Friend（離線優先 TRPG 工具）的隱私政策與使用者說明書。
+theme: minima
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私政策 · Braing Friend</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="brand"><span class="dot"></span>Braing Friend</span>
+    <nav>
+      <a href="index.html">回首頁</a>
+      <a href="#ai">AI 資料</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc" style="padding-top:clamp(28px,5vw,56px)">
+  <span class="eyebrow">Privacy Policy</span>
+  <h1>隱私政策</h1>
+  <p>生效日期：<strong>2026 年 12 月 1 日</strong>　·　最後更新：<strong>2026 年 12 月 1 日</strong></p>
+
+  <div class="callout">
+    <p><strong>一句話版本：</strong>這個 App 沒有帳號、沒有雲端同步、沒有廣告與追蹤分析。你的角色卡、世界觀與骰子紀錄都存放在你自己的裝置上。只有在你主動使用 AI 功能時，該次內容才會送到你自己設定的 AI 服務。</p>
+  </div>
+
+  <h2 id="who">1. 我們是誰</h2>
+  <table>
+    <tr><th>項目</th><th>內容</th></tr>
+    <tr><td>應用程式</td><td>Braing Friend（套件名稱 <code>com.braingfriend.app</code>）</td></tr>
+    <tr><td>開發者</td><td>Annie Yiu（個人開發者）</td></tr>
+    <tr><td>聯絡信箱</td><td><a href="mailto:yiu789456@gmail.com">yiu789456@gmail.com</a></td></tr>
+    <tr><td>適用地區</td><td>Google Play 上架的國家與地區</td></tr>
+  </table>
+
+  <h2 id="collect">2. 我們收集哪些資料</h2>
+  <p><strong>開發者不收集、不取得、不儲存你的任何個人資料。</strong>本 App 沒有建立帳號、沒有連線到開發者的伺服器、也沒有分析或廣告 SDK。</p>
+  <table>
+    <tr><th>資料</th><th>存放位置</th><th>開發者看得到嗎</th></tr>
+    <tr><td>角色卡、世界觀、骰子紀錄、備註</td><td>你的裝置本機資料庫</td><td>否</td></tr>
+    <tr><td>AI 服務 API 金鑰、Discord／QQ／Line 憑證</td><td>裝置的系統安全儲存（Android Keystore／Windows DPAPI）加密後存放</td><td>否</td></tr>
+    <tr><td>備份檔</td><td><code>.bfbackup</code>，存在你選擇的資料夾（本機或你指定的雲端同步資料夾）</td><td>否</td></tr>
+  </table>
+
+  <h2 id="ai">3. AI 功能（第三方服務）</h2>
+  <p>AI 功能預設關閉，且<strong>需要你自己提供 API 金鑰</strong>。當你主動要求生成或修改內容時，該次相關文字（例如角色名稱、描述、你輸入的提示）會透過 HTTPS 傳送到<strong>你自己設定的 AI 服務供應商</strong>（例如 OpenAI 相容服務或 DeepSeek）。本 App 不內建任何開發者持有的 AI 服務，也不代為轉發。</p>
+  <ul>
+    <li>傳送內容的範圍：僅該次請求所需的文字；不會自動上傳整份角色卡或整個資料庫。</li>
+    <li>是否保存、保存多久、如何處理：由<strong>該供應商的政策</strong>決定，與本 App 無關。請參閱你所用供應商的隱私條款。</li>
+    <li>本機模型選項：可選擇接本機 provider，資料完全不出裝置。</li>
+    <li>AI 的輸出在套用前一律以「提案」呈現，需你按下套用才會寫入。</li>
+  </ul>
+
+  <h2 id="perm">4. 權限與用途</h2>
+  <table>
+    <tr><th>權限</th><th>用途</th></tr>
+    <tr><td><code>SYSTEM_ALERT_WINDOW</code></td><td>顯示在其他應用程式上層：顯示桌寵懸浮球</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE</code></td><td>桌寵在前景服務中持續播放動畫（含 <code>FOREGROUND_SERVICE_SPECIAL_USE</code>）</td></tr>
+    <tr><td><code>POST_NOTIFICATIONS</code></td><td>顯示桌寵與備份相關提示</td></tr>
+    <tr><td>無障礙服務（選用，需你手動開啟）</td><td>把「常用文字」貼到其他 App；不讀取你的螢幕內容</td></tr>
+    <tr><td>檔案存取（透過系統檔案選擇器）</td><td>匯入角色卡、選擇備份資料夾</td></tr>
+  </table>
+  <p>以上權限皆為選用功能所需；不開啟時，其餘功能仍可正常使用。</p>
+
+  <h2 id="retention">5. 資料保存與刪除</h2>
+  <ul>
+    <li>資料只存在你的裝置與你指定的備份資料夾。移除 App 即刪除裝置內資料；備份檔由你自行保管與刪除。</li>
+    <li>App 內提供匯出（BCF／JSON）與刪除功能；刪除後無法復原。</li>
+    <li>開發者手上沒有任何你的資料，因此無法代為刪除或匯出。</li>
+  </ul>
+
+  <h2 id="children">6. 兒童與青少年</h2>
+  <p>本 App 為桌上角色扮演遊戲（TRPG）工具，非以兒童為目標對象。內容可能包含恐怖或神話題材，分級依 Google Play 內容分級結果顯示。若你未達所在地法定年齡，請在家長或監護人同意下使用。</p>
+
+  <h2 id="thirdparty">7. 第三方元件</h2>
+  <p>本 App 使用開源軟體元件（Flutter 與各套件），這些元件本身不向開發者回傳資料。若你啟用需要網路的第三方服務（Discord、QQ／OneBot、Line、AI 供應商），其處理方式由各自的條款規範。</p>
+
+  <h2 id="changes">8. 政策變更</h2>
+  <p>若本政策有實質變更，會更新本頁的「最後更新」日期，必要時在 App 更新說明中告知。繼續使用即表示你接受更新後的政策。</p>
+
+  <h2 id="contact">9. 聯絡我們</h2>
+  <p>對隱私政策有疑問，或想確認本 App 的資料處理方式：<br>
+  電子郵件：<a href="mailto:yiu789456@gmail.com">yiu789456@gmail.com</a><br>
+  開發者：Annie Yiu</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Braing Friend</span>
+    <a href="index.html">首頁</a>
+    <a href="mailto:yiu789456@gmail.com">yiu789456@gmail.com</a>
+    <span>生效 2026-12-01</span>
+  </div>
+</footer>
+
+</body>
+</html>

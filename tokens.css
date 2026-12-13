@@ -1,0 +1,18 @@
+/* Braing Friend 發佈頁設計變數（與 App 主題同源） */
+:root{
+  --bg:#141119;
+  --surface:#1c1823;
+  --surface-2:#241f2c;
+  --line:#332c3d;
+  --text:#f1edf6;
+  --muted:#b4aabc;
+  --gold:#e3c078;
+  --gold-ink:#1c1b1f;
+  --primary:#8f7cc4;
+  --radius:18px;
+  --radius-sm:12px;
+  --pad:clamp(20px, 5vw, 64px);
+  --maxw:1120px;
+  --font:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --shadow:0 18px 40px rgba(0,0,0,.35);
+}
