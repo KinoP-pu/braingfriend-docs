@@ -8,10 +8,16 @@
 | 檔案 | 用途 |
 |---|---|
 | `index.html` | 發佈頁（對外介紹） |
-| `privacy.html` | 隱私政策（Play Console 要填的那個 URL） |
+| `privacy.html` | 隱私政策（Play Console 要填的那個 URL）；**內容是 `doc/00-規格/品牌/隱私政策.html` 的副本**——改政策時改那一份、再複製過來，別在這裡改（2026-12-13 同步成九節定稿版，舊的 12-07 十節版作廢） |
 | `site.css` | 樣式 |
 | `tokens.css` | 設計變數（與 App 主題同源：深底 #141119、金色 #E3C078） |
 | `.nojekyll` | GitHub Pages 用，避免 Jekyll 處理 |
+
+**改政策的同步指令**（唯一真相是品牌版，改完複製過來，不要兩邊各改一次）：
+
+```powershell
+Copy-Item doc/00-規格/品牌/隱私政策.html doc/00-規格/發佈頁/privacy.html -Force
+```
 
 ## 要補的圖（全部目前是佔位框）
 
