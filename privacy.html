@@ -1,101 +1,99 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>隱私政策 · Braing Friend</title>
-<link rel="stylesheet" href="site.css">
+<title>Braing Friend 隱私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Segoe UI", "Noto Sans TC", "PingFang TC", sans-serif;
+         max-width: 820px; margin: 0 auto; padding: 24px 18px 64px; line-height: 1.75; }
+  h1 { font-size: 1.6rem; margin: .2em 0 .6em; }
+  h2 { font-size: 1.2rem; margin-top: 2em; border-bottom: 1px solid #8884; padding-bottom: .3em; }
+  .eff { color: #666; font-size: .95rem; margin-bottom: 2em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .95rem; }
+  th, td { border: 1px solid #8884; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #8881; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: .9em; background: #8881; padding: 1px 4px; border-radius: 4px; }
+  .note { background: #8881; border-left: 4px solid #8886; padding: 10px 14px; margin: 1em 0; }
+  footer { margin-top: 3em; color: #666; font-size: .9rem; }
+</style>
 </head>
 <body>
+<h1>Braing Friend 隱私政策</h1>
+<p class="eff">生效日期：2026 年 12 月 13 日</p>
 
-<header class="site">
-  <div class="wrap">
-    <span class="brand"><span class="dot"></span>Braing Friend</span>
-    <nav>
-      <a href="index.html">回首頁</a>
-      <a href="#ai">AI 資料</a>
-      <a href="#contact">聯絡</a>
-    </nav>
-  </div>
-</header>
+<p>本政策說明 Braing Friend（以下稱「本 App」）如何處理你的資料。簡單說：<strong>我們沒有自己的伺服器</strong>，你的資料存在你的裝置；只有你主動使用雲端備份、代發或 AI 功能時，資料才會離開裝置，且終點都是你自己選擇的服務。</p>
 
-<main class="wrap doc" style="padding-top:clamp(28px,5vw,56px)">
-  <span class="eyebrow">Privacy Policy</span>
-  <h1>隱私政策</h1>
-  <p>生效日期：<strong>2026 年 12 月 1 日</strong>　·　最後更新：<strong>2026 年 12 月 1 日</strong></p>
+<h2>一、我們收集什麼</h2>
+<p>我們沒有自己的伺服器。你的資料存在你的裝置；只有三種情況會離開裝置：①你主動按下雲端備份（存到你自己帳號的 Google Drive）②你設定並按下 Discord／LINE 代發 ③你使用 AI 功能（送到你指定的供應商）。</p>
+<table>
+<tr><th>資料</th><th>是否送到伺服器</th><th>說明</th></tr>
+<tr><td>角色卡、筆記、世界觀</td><td>否</td><td>存在你的裝置本機資料庫</td></tr>
+<tr><td>骰子紀錄</td><td>否</td><td>存在本機；若你選擇「頻道模式」，紀錄會出現在你自己的 Discord 頻道</td></tr>
+<tr><td>頭像與匯出檔案</td><td>否</td><td>由你匯出到你的裝置或你指定的資料夾</td></tr>
+<tr><td>帳號資料（Google）</td><td>只在你主動啟用雲端備份時</td><td>用 Google 登入取得電子郵件、顯示名稱與大頭貼，只用來顯示「連上哪個帳號」並取得 <code>drive.file</code> 權限（App 只看得到它自己建立的檔案）；開發者拿不到、也未保存</td></tr>
+<tr><td>使用統計／當機回報</td><td>無</td><td>未整合任何分析或崩潰回報服務</td></tr>
+<tr><td>代發的文字（你按下才送）</td><td>送出到你自己設定的服務</td><td>你按下 Discord／LINE 代發或送出 AI 時才傳出；不按就不傳</td></tr>
+</table>
 
-  <div class="callout">
-    <p><strong>一句話版本：</strong>這個 App 沒有帳號、沒有雲端同步、沒有廣告與追蹤分析。你的角色卡、世界觀與骰子紀錄都存放在你自己的裝置上。只有在你主動使用 AI 功能時，該次內容才會送到你自己設定的 AI 服務。</p>
-  </div>
+<h2>二、需要網路的功能（實際連到這些端點）</h2>
+<table>
+<tr><th>功能</th><th>連到哪裡</th><th>送出的內容</th></tr>
+<tr><td>Google Drive 備份／還原（你主動按）</td><td>你自己的 Google 帳號（<code>drive.file</code> 權限，只看得到本 App 的檔案）</td><td>你按下備份後產生的壓縮檔</td></tr>
+<tr><td>Discord 頻道代發／匯出</td><td>你自己設定的 Discord 機械人或 webhook</td><td>你輸入的骰子指令或匯出請求</td></tr>
+<tr><td>LINE 代發（若啟用）</td><td>LINE 官方 API（<code>api.line.me/v2/bot/message/push</code>，用你自己的 channel token）</td><td>你要代發的文字</td></tr>
+<tr><td>AI 功能（若設定 API 金鑰）</td><td>你指定的 AI 供應商</td><td>你選擇送出的文字</td></tr>
+<tr><td>規則書／法術查詢</td><td><code>5e.tools</code>、<code>raw.githubusercontent.com</code>（GET 公開資料）</td><td>不送出你的資料</td></tr>
+<tr><td>說明書連結</td><td>GitHub（GET，只下載說明頁）</td><td>不送出你的資料</td></tr>
+<tr><td>Discord 頭像顯示</td><td><code>cdn.discordapp.com</code>（GET）</td><td>不送出你的資料</td></tr>
+<tr><td>OneDrive（連線尚未開放）</td><td><code>graph.microsoft.com</code></td><td>目前不上傳任何資料</td></tr>
+<tr><td>Play 內購（若你購買）</td><td>Google Play（由 Google 處理交易）</td><td>交易由 Google 完成，App 只存「已解鎖」的本機旗標</td></tr>
+</table>
+<div class="note">這些連線都不是我們的伺服器：Drive／Discord／LINE／AI 用你自己設定的憑證，5e.tools／GitHub／Discord CDN 是公開資料下載，內購由 Google Play 處理。本 App 沒有開發者營運的後端。</div>
 
-  <h2 id="who">1. 我們是誰</h2>
-  <table>
-    <tr><th>項目</th><th>內容</th></tr>
-    <tr><td>應用程式</td><td>Braing Friend（套件名稱 <code>com.braingfriend.app</code>）</td></tr>
-    <tr><td>開發者</td><td>Annie Yiu（個人開發者）</td></tr>
-    <tr><td>聯絡信箱</td><td><a href="mailto:yiu789456@gmail.com">yiu789456@gmail.com</a></td></tr>
-    <tr><td>適用地區</td><td>Google Play 上架的國家與地區</td></tr>
-  </table>
+<h2>三、AI 功能的資料外送範圍</h2>
+<table>
+<tr><th>送出</th><th>不送出</th></tr>
+<tr><td>你主動輸入的描述文字</td><td>角色卡的完整資料</td></tr>
+<tr><td>你勾選要送出的欄位</td><td>跑團紀錄、私訊、圖片</td></tr>
+<tr><td>—</td><td>API 金鑰以外的任何憑證</td></tr>
+</table>
+<p>API 金鑰儲存在裝置的安全儲存區（Android Keystore），<strong>不會上傳</strong>。</p>
 
-  <h2 id="collect">2. 我們收集哪些資料</h2>
-  <p><strong>開發者不收集、不取得、不儲存你的任何個人資料。</strong>本 App 沒有建立帳號、沒有連線到開發者的伺服器、也沒有分析或廣告 SDK。</p>
-  <table>
-    <tr><th>資料</th><th>存放位置</th><th>開發者看得到嗎</th></tr>
-    <tr><td>角色卡、世界觀、骰子紀錄、備註</td><td>你的裝置本機資料庫</td><td>否</td></tr>
-    <tr><td>AI 服務 API 金鑰、Discord／QQ／Line 憑證</td><td>裝置的系統安全儲存（Android Keystore／Windows DPAPI）加密後存放</td><td>否</td></tr>
-    <tr><td>備份檔</td><td><code>.bfbackup</code>，存在你選擇的資料夾（本機或你指定的雲端同步資料夾）</td><td>否</td></tr>
-  </table>
+<h2>四、權限</h2>
+<table>
+<tr><th>權限</th><th>用途</th><th>可否拒絕</th></tr>
+<tr><td>網際網路</td><td>上述網路功能</td><td>可（拒絕後僅影響該功能）</td></tr>
+<tr><td>儲存／檔案存取</td><td>匯出、備份、匯入</td><td>可</td></tr>
+<tr><td>顯示在其他應用程式上層</td><td>桌寵浮球</td><td>可</td></tr>
+<tr><td>Google Drive（<code>drive.file</code>）</td><td>雲端備份／還原</td><td>可（不啟用備份就不授權；Drive 版才有）</td></tr>
+<tr><td>通知</td><td>提醒與計時</td><td>可</td></tr>
+</table>
 
-  <h2 id="ai">3. AI 功能（第三方服務）</h2>
-  <p>AI 功能預設關閉，且<strong>需要你自己提供 API 金鑰</strong>。當你主動要求生成或修改內容時，該次相關文字（例如角色名稱、描述、你輸入的提示）會透過 HTTPS 傳送到<strong>你自己設定的 AI 服務供應商</strong>（例如 OpenAI 相容服務或 DeepSeek）。本 App 不內建任何開發者持有的 AI 服務，也不代為轉發。</p>
-  <ul>
-    <li>傳送內容的範圍：僅該次請求所需的文字；不會自動上傳整份角色卡或整個資料庫。</li>
-    <li>是否保存、保存多久、如何處理：由<strong>該供應商的政策</strong>決定，與本 App 無關。請參閱你所用供應商的隱私條款。</li>
-    <li>本機模型選項：可選擇接本機 provider，資料完全不出裝置。</li>
-    <li>AI 的輸出在套用前一律以「提案」呈現，需你按下套用才會寫入。</li>
-  </ul>
+<h2>五、兒童</h2>
+<p>本 App 不是給 13 歲以下兒童使用，也不刻意收集兒童資料；Google 帳號資料（電子郵件、顯示名稱）只在你主動啟用雲端備份時取得（見第一節）。</p>
 
-  <h2 id="perm">4. 權限與用途</h2>
-  <table>
-    <tr><th>權限</th><th>用途</th></tr>
-    <tr><td><code>SYSTEM_ALERT_WINDOW</code></td><td>顯示在其他應用程式上層：顯示桌寵懸浮球</td></tr>
-    <tr><td><code>FOREGROUND_SERVICE</code></td><td>桌寵在前景服務中持續播放動畫（含 <code>FOREGROUND_SERVICE_SPECIAL_USE</code>）</td></tr>
-    <tr><td><code>POST_NOTIFICATIONS</code></td><td>顯示桌寵與備份相關提示</td></tr>
-    <tr><td>無障礙服務（選用，需你手動開啟）</td><td>把「常用文字」貼到其他 App；不讀取你的螢幕內容</td></tr>
-    <tr><td>檔案存取（透過系統檔案選擇器）</td><td>匯入角色卡、選擇備份資料夾</td></tr>
-  </table>
-  <p>以上權限皆為選用功能所需；不開啟時，其餘功能仍可正常使用。</p>
+<h2>六、第三方服務</h2>
+<p>本 App 不內建任何第三方分析、廣告或追蹤 SDK。你主動使用 Google Drive 備份時，檔案存在你自己的 Google 帳號，開發者無權讀取（<code>drive.file</code> 權限只讓 App 看到自己建立的檔案）。若你自行設定第三方服務（Discord、LINE、AI 供應商），那些服務的隱私政策由它們各自負責。</p>
 
-  <h2 id="retention">5. 資料保存與刪除</h2>
-  <ul>
-    <li>資料只存在你的裝置與你指定的備份資料夾。移除 App 即刪除裝置內資料；備份檔由你自行保管與刪除。</li>
-    <li>App 內提供匯出（BCF／JSON）與刪除功能；刪除後無法復原。</li>
-    <li>開發者手上沒有任何你的資料，因此無法代為刪除或匯出。</li>
-  </ul>
+<h2>七、你的控制權</h2>
+<table>
+<tr><th>你想要的</th><th>怎麼做</th></tr>
+<tr><td>刪除全部資料</td><td>設定 → 備份全部資料（先備份）→ 清除 App 資料，或直接移除 App</td></tr>
+<tr><td>刪除雲端備份</td><td>到你自己的 Google Drive 刪掉本 App 建立的資料夾內檔案；在 App 斷開帳號後，App 也不再看得見那些檔案</td></tr>
+<tr><td>停止所有網路功能</td><td>不設定機械人／API 金鑰即可</td></tr>
+<tr><td>匯出帶走資料</td><td>設定 → 備份全部資料（BCF／JSON／Excel）</td></tr>
+</table>
 
-  <h2 id="children">6. 兒童與青少年</h2>
-  <p>本 App 為桌上角色扮演遊戲（TRPG）工具，非以兒童為目標對象。內容可能包含恐怖或神話題材，分級依 Google Play 內容分級結果顯示。若你未達所在地法定年齡，請在家長或監護人同意下使用。</p>
+<h2>八、聯絡方式</h2>
+<p>開發者：Braing Friend（個人開發者帳號）<br>
+電子郵件：<a href="mailto:braingfriend@gmail.com">braingfriend@gmail.com</a><br>
+生效日期：2026 年 12 月 13 日</p>
 
-  <h2 id="thirdparty">7. 第三方元件</h2>
-  <p>本 App 使用開源軟體元件（Flutter 與各套件），這些元件本身不向開發者回傳資料。若你啟用需要網路的第三方服務（Discord、QQ／OneBot、Line、AI 供應商），其處理方式由各自的條款規範。</p>
+<h2>九、政策變更</h2>
+<p>若本政策變更，會更新本頁並註明日期。重大變更會在 App 內提示。</p>
 
-  <h2 id="changes">8. 政策變更</h2>
-  <p>若本政策有實質變更，會更新本頁的「最後更新」日期，必要時在 App 更新說明中告知。繼續使用即表示你接受更新後的政策。</p>
-
-  <h2 id="contact">9. 聯絡我們</h2>
-  <p>對隱私政策有疑問，或想確認本 App 的資料處理方式：<br>
-  電子郵件：<a href="mailto:yiu789456@gmail.com">yiu789456@gmail.com</a><br>
-  開發者：Annie Yiu</p>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 Braing Friend</span>
-    <a href="index.html">首頁</a>
-    <a href="mailto:yiu789456@gmail.com">yiu789456@gmail.com</a>
-    <span>生效 2026-12-01</span>
-  </div>
-</footer>
-
+<footer>本頁與 Google Play 商店頁的「資料安全性」宣告同口徑。</footer>
 </body>
 </html>
